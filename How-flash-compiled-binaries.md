@@ -3,11 +3,11 @@ You need:
 
 Download following files:
 
-- [app.out-0x00000.bin](https://github.com/fdivitto/ESPWebFramework/raw/master/projects/ESPWebFramework/app.out-0x00000.bin)
+- [app.out-0x00000.bin](https://github.com/fdivitto/ESPWebFramework/raw/master/projects/ESPWebFramework/build/app.out-0x00000.bin)
 
-- [app.out-0x11000.bin](https://github.com/fdivitto/ESPWebFramework/raw/master/projects/ESPWebFramework/app.out-0x11000.bin)
+- [app.out-0x11000.bin](https://github.com/fdivitto/ESPWebFramework/raw/master/projects/ESPWebFramework/build/app.out-0x11000.bin)
 
-- [webcontent.bin](https://github.com/fdivitto/ESPWebFramework/raw/master/projects/ESPWebFramework/webcontent.bin)
+- [webcontent.bin](https://github.com/fdivitto/ESPWebFramework/raw/master/projects/ESPWebFramework/build/webcontent.bin)
 
 - [esptool.py](https://github.com/fdivitto/ESPWebFramework/raw/master/SDK/esptool.py)
 
