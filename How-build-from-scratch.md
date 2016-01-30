@@ -11,7 +11,7 @@ easy_install slimmer
 
 Move to ESPWebFramework\projects\ESPWebFramework directory and double click on:
 ```
-console.cmd
+winconsole.cmd
 ```
 
 Now run:
