@@ -3,6 +3,8 @@ WiFi configuration (Client Mode):
 
 Flash File System browser and uploader:
 ![ss2](https://github.com/fdivitto/ESPWebFramework/raw/master/docs/images/fsbrowser.jpg)
+![ss2](https://github.com/fdivitto/ESPWebFramework/raw/master/docs/images/fsbrowser2.jpg)
+![ss2](https://github.com/fdivitto/ESPWebFramework/raw/master/docs/images/fsbrowser3.jpg)
 
 WiFi configuration (Access Point):
 ![ss3](https://github.com/fdivitto/ESPWebFramework/raw/master/docs/images/wificonf1.jpg)
